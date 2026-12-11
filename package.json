@@ -1,0 +1,21 @@
+{
+  "name": "tpm-",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Caesarrrs/TPM-.git"
+  },
+  "keywords": [],
+  "author": "Yehezkiel Caesar",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Caesarrrs/TPM-/issues"
+  },
+  "homepage": "https://github.com/Caesarrrs/TPM-#readme"
+}
